@@ -12,8 +12,14 @@ The reference text of the project: our diagnosis, our bet, how we work, and what
 |---|---|---|
 | English | [en.md](texts/education-as-development/en.md) | [PDF](texts/education-as-development/pdf/education-as-development-en.pdf) |
 | Русский (original) | [ru.md](texts/education-as-development/ru.md) | [PDF](texts/education-as-development/pdf/education-as-development-ru.pdf) |
-
-Planned: Українська, Español, Svenska, Français, Deutsch, Қазақша, Polski, Português.
+| Українська | [uk.md](texts/education-as-development/uk.md) | [PDF](texts/education-as-development/pdf/education-as-development-uk.pdf) |
+| Español | [es.md](texts/education-as-development/es.md) | [PDF](texts/education-as-development/pdf/education-as-development-es.pdf) |
+| Svenska | [sv.md](texts/education-as-development/sv.md) | [PDF](texts/education-as-development/pdf/education-as-development-sv.pdf) |
+| Français | [fr.md](texts/education-as-development/fr.md) | [PDF](texts/education-as-development/pdf/education-as-development-fr.pdf) |
+| Deutsch | [de.md](texts/education-as-development/de.md) | [PDF](texts/education-as-development/pdf/education-as-development-de.pdf) |
+| Қазақша | [kk.md](texts/education-as-development/kk.md) | [PDF](texts/education-as-development/pdf/education-as-development-kk.pdf) |
+| Polski | [pl.md](texts/education-as-development/pl.md) | [PDF](texts/education-as-development/pdf/education-as-development-pl.pdf) |
+| Português | [pt.md](texts/education-as-development/pt.md) | [PDF](texts/education-as-development/pdf/education-as-development-pt.pdf) |
 
 The text is written in Russian; the other language versions are translations. If you find a mistake, please open an issue.
 
