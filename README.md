@@ -45,6 +45,7 @@ This is a working edition: the text changes. The edition date is on the first li
 ## How the files are made
 
 - `tools/export_from_obsidian.py` — turns the authors' Russian working notes into clean Markdown, one folder per text.
+- `tools/diff_blocks.py` — lists the blocks that changed between two editions of the Russian text, so translators know what to redo.
 - `tools/check_translation.py` — checks that a translation mirrors the Russian original block for block.
 - `tools/build_pdf.sh` — builds the PDFs of every text (needs pandoc and xelatex).
 
