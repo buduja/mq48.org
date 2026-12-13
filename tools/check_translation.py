@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check that a translation has the same structure as the Russian original.
 
-Usage:  python3 tools/check_translation.py <translation.md> <ru.md>
+Usage:  python3 tools/check_translation.py <translation.md> <ru.md>   (both texts)
 Exit code 0 means the structure matches.
 """
 import re, sys
@@ -14,12 +14,15 @@ def blocks(t):
 
 SUF = {"а": "a", "б": "b", "в": "c"}
 def ids(t):
+    """Numbered paragraphs: **A1. …** in "Education as Development", **1.1. …** in "What We Actually Do"."""
     out = []
     for letter, num, suf in re.findall(r"^\*\*([A-F])(\d+)([а-вa-c]?)\. ", t, flags=re.M):
         out.append(letter + num + SUF.get(suf, suf))
+    out += re.findall(r"^\*\*(\d+\.\d+)\. ", t, flags=re.M)
     return out
 
 def refs(t):
+    t = re.sub(r"\]\([^)]*\)", "]()", t)  # letters and digits inside URLs are not references
     return sorted(l + n + SUF.get(s, s) for l, n, s in re.findall(r"(?<![A-Za-z0-9/])([A-F])(\d+)([а-вa-c]?)(?![A-Za-z0-9])", t))
 
 def main(tr_path, ru_path):
