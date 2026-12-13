@@ -6,7 +6,7 @@ Open materials of the MQ48 project — an education project for teenagers and ad
 
 ### Education as Development
 
-The reference text of the project: our diagnosis, our bet, how we work, and what we are testing.
+The first reference text: our diagnosis, our bet, how we work, and what we are testing.
 
 | Language | Markdown | PDF |
 |---|---|---|
@@ -21,14 +21,32 @@ The reference text of the project: our diagnosis, our bet, how we work, and what
 | Polski | [pl.md](texts/education-as-development/pl.md) | [PDF](texts/education-as-development/pdf/education-as-development-pl.pdf) |
 | Português | [pt.md](texts/education-as-development/pt.md) | [PDF](texts/education-as-development/pdf/education-as-development-pt.pdf) |
 
-The text is written in Russian; the other language versions are translations. If you find a mistake, please open an issue.
+### What We Actually Do
+
+The second reference text: the practice. What an immersion is, the two lenses we work through, paradoxical tasks, reflection, play, and what several days together add.
+
+| Language | Markdown | PDF |
+|---|---|---|
+| English | [en.md](texts/what-we-actually-do/en.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-en.pdf) |
+| Русский (original) | [ru.md](texts/what-we-actually-do/ru.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-ru.pdf) |
+| Українська | [uk.md](texts/what-we-actually-do/uk.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-uk.pdf) |
+| Español | [es.md](texts/what-we-actually-do/es.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-es.pdf) |
+| Svenska | [sv.md](texts/what-we-actually-do/sv.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-sv.pdf) |
+| Français | [fr.md](texts/what-we-actually-do/fr.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-fr.pdf) |
+| Deutsch | [de.md](texts/what-we-actually-do/de.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-de.pdf) |
+| Қазақша | [kk.md](texts/what-we-actually-do/kk.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-kk.pdf) |
+| Polski | [pl.md](texts/what-we-actually-do/pl.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-pl.pdf) |
+| Português | [pt.md](texts/what-we-actually-do/pt.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-pt.pdf) |
+
+Both texts are written in Russian; the other language versions are translations. If you find a mistake, please open an issue.
 
 This is a working edition: the text changes. The edition date is on the first line of each file.
 
 ## How the files are made
 
-- `tools/export_from_obsidian.py` — turns the authors' working notes into clean Markdown.
-- `tools/build_pdf.sh` — builds the PDFs (needs pandoc and xelatex).
+- `tools/export_from_obsidian.py` — turns the authors' Russian working notes into clean Markdown, one folder per text.
+- `tools/check_translation.py` — checks that a translation mirrors the Russian original block for block.
+- `tools/build_pdf.sh` — builds the PDFs of every text (needs pandoc and xelatex).
 
 ## License
 
