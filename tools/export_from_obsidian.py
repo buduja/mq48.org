@@ -8,7 +8,7 @@ layer at the bottom of a note, turns Obsidian wiki-links into ordinary Markdown 
 adds the edition line under the title, and refuses to write a file that still contains
 vault-only markup or [bracketed] placeholders.
 
-Two texts are exported, each into texts/<slug>/. Only Russian is exported: the working
+Three texts are exported, each into texts/<slug>/. Only Russian is exported: the working
 notes in the vault are the source. All translations, English included, are made from the
 exported Russian file and live only in this repository.
 """
@@ -16,15 +16,22 @@ import re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "texts"
-EDITION = {"date_en": "December 13, 2026", "date_ru": "13 декабря 2026"}
+EDITION = {"date_en": "December 29, 2026", "date_ru": "29 декабря 2026"}
 CC = "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
-ED_RU = f"*Рабочая редакция · {EDITION['date_ru']} · Катерина Раханская, Алексей Константинов · {CC}*"
+def edition_ru(date_ru):
+    return f"*Рабочая редакция · {date_ru} · Катерина Раханская, Алексей Константинов · {CC}*"
+ED_RU = edition_ru(EDITION["date_ru"])
+# The third text has its own edition date.
+ED_RU_FIRST_PLAY = edition_ru("28 декабря 2026")
 TEXTS = {
     "education-as-development": {
         "ru": ("Образование как развитие — рабочая версия.md", ED_RU),
     },
     "what-we-actually-do": {
         "ru": ("Что мы на самом деле делаем - рабочая версия.md", ED_RU),
+    },
+    "first-play-the-future": {
+        "ru": ("Сначала сыграть в будущее — рабочая версия.md", ED_RU_FIRST_PLAY),
     },
 }
 EDITORIAL = re.compile(r"^# Редакторский слой.*\Z", flags=re.M | re.S)
@@ -65,7 +72,7 @@ def export(text_slug: str, lang: str, vault: Path) -> Path:
 
     problems = []
     if "[[" in text or "]]" in text: problems.append("wiki-links left")
-    if re.search(r"^> ", text, flags=re.M): problems.append("call-out or quote block left")
+    if re.search(r"^> ?\[!", text, flags=re.M): problems.append("call-out left")
     if "не публикуется" in text: problems.append("team-only section left")
     todo = re.findall(r"(?<!\])\[[^\]\[]+\](?![(\]])", text)
     if todo: problems.append(f"bracketed placeholders: {todo[:5]}")

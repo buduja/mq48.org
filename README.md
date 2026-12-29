@@ -23,7 +23,7 @@ The first reference text: our diagnosis, our bet, how we work, and what we are t
 
 ### What We Actually Do
 
-The second reference text: the practice. What an immersion is, the two lenses we work through, paradoxical tasks, reflection, play, and what several days together add.
+The second reference text: the practice. What an immersion is, the two lenses we work through, paradoxical problems, reflection, play, and what several days together add.
 
 | Language | Markdown | PDF |
 |---|---|---|
@@ -38,7 +38,24 @@ The second reference text: the practice. What an immersion is, the two lenses we
 | Polski | [pl.md](texts/what-we-actually-do/pl.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-pl.pdf) |
 | Português | [pt.md](texts/what-we-actually-do/pt.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-pt.pdf) |
 
-Both texts are written in Russian; the other language versions are translations. If you find a mistake, please open an issue.
+### First, Play the Future
+
+The third reference text: two old questions of education — what to teach children and what to do about their desire to learn — and why, for us, they turned out to be one question. Our proposal: let teenagers first play the future they are being prepared for.
+
+| Language | Markdown | PDF |
+|---|---|---|
+| English | [en.md](texts/first-play-the-future/en.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-en.pdf) |
+| Русский (original) | [ru.md](texts/first-play-the-future/ru.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-ru.pdf) |
+| Українська | [uk.md](texts/first-play-the-future/uk.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-uk.pdf) |
+| Español | [es.md](texts/first-play-the-future/es.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-es.pdf) |
+| Svenska | [sv.md](texts/first-play-the-future/sv.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-sv.pdf) |
+| Français | [fr.md](texts/first-play-the-future/fr.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-fr.pdf) |
+| Deutsch | [de.md](texts/first-play-the-future/de.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-de.pdf) |
+| Қазақша | [kk.md](texts/first-play-the-future/kk.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-kk.pdf) |
+| Polski | [pl.md](texts/first-play-the-future/pl.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-pl.pdf) |
+| Português | [pt.md](texts/first-play-the-future/pt.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-pt.pdf) |
+
+All three texts are written in Russian; the other language versions are translations. If you find a mistake, please open an issue.
 
 This is a working edition: the text changes. The edition date is on the first line of each file.
 

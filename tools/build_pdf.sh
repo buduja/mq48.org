@@ -1,6 +1,8 @@
 #!/bin/sh
 # Build a PDF for every language file of every text in texts/<text>/.
 # Needs pandoc and xelatex; DejaVu Serif covers Latin, Cyrillic and Kazakh letters.
+# "+smart" turns straight quotes and apostrophes into typographic ones; without it
+# LaTeX prints every straight double quote as a closing one.
 # Usage: tools/build_pdf.sh [text-slug ...]   (no arguments = all texts)
 set -e
 cd "$(dirname "$0")/../texts"
@@ -11,7 +13,7 @@ for text in "$@"; do
     mkdir -p pdf
     for f in ??.md; do
       lang="${f%.md}"
-      pandoc "$f" -f gfm -o "pdf/$text-$lang.pdf" \
+      pandoc "$f" -f gfm+smart -o "pdf/$text-$lang.pdf" \
         --pdf-engine=xelatex \
         -V mainfont="DejaVu Serif" -V monofont="DejaVu Sans Mono" \
         -V fontsize=11pt -V papersize=a4 -V geometry:margin=2.5cm \

@@ -1,6 +1,6 @@
 # Utbildning som utveckling
 
-*Arbetsutgåva · 13 december 2026 · Katerina Rakhanskaya, Alexey Konstantinov · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+*Arbetsutgåva · 29 december 2026 · Katerina Rakhanskaya, Alexey Konstantinov · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
 
 ## Snabbstart
 

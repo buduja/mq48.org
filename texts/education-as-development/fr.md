@@ -1,6 +1,6 @@
 # L'éducation comme développement
 
-*Édition de travail · 13 décembre 2026 · Katerina Rakhanskaya, Alexey Konstantinov · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+*Édition de travail · 29 décembre 2026 · Katerina Rakhanskaya, Alexey Konstantinov · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
 
 ## En bref
 

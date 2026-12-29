@@ -1,6 +1,6 @@
 # Bildung als Entwicklung
 
-*Arbeitsfassung · 13. Dezember 2026 · Katerina Rakhanskaya, Alexey Konstantinov · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+*Arbeitsfassung · 29. Dezember 2026 · Katerina Rakhanskaya, Alexey Konstantinov · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
 
 ## Schnelleinstieg
 

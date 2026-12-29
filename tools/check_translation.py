@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check that a translation has the same structure as the Russian original.
 
-Usage:  python3 tools/check_translation.py <translation.md> <ru.md>   (both texts)
+Usage:  python3 tools/check_translation.py <translation.md> <ru.md>   (any of the texts)
 Exit code 0 means the structure matches.
 """
 import re, sys
@@ -12,13 +12,16 @@ def load(path):
 def blocks(t):
     return [b.strip() for b in re.split(r"\n\s*\n", t) if b.strip()]
 
-SUF = {"а": "a", "б": "b", "в": "c"}
+SUF = {"а": "a", "б": "b", "в": "c", "г": "d", "д": "e", "е": "f"}
 def ids(t):
-    """Numbered paragraphs: **A1. …** in "Education as Development", **1.1. …** in "What We Actually Do"."""
+    """Numbered paragraphs: **A1. …** in "Education as Development", **1.1. …** in "What We Actually Do",
+    **1.4a.** (a label with no title) in "First, Play the Future"."""
     out = []
     for letter, num, suf in re.findall(r"^\*\*([A-F])(\d+)([а-вa-c]?)\. ", t, flags=re.M):
         out.append(letter + num + SUF.get(suf, suf))
     out += re.findall(r"^\*\*(\d+\.\d+)\. ", t, flags=re.M)
+    for num, suf in re.findall(r"^\*\*(\d+\.\d+)([а-еa-f]?)\.\*\*", t, flags=re.M):
+        out.append(num + SUF.get(suf, suf))
     return out
 
 def refs(t):
