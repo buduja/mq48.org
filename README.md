@@ -15,6 +15,7 @@ The first reference text: our diagnosis, our bet, how we work, and what we are t
 | Українська | [uk.md](texts/education-as-development/uk.md) | [PDF](texts/education-as-development/pdf/education-as-development-uk.pdf) |
 | Español | [es.md](texts/education-as-development/es.md) | [PDF](texts/education-as-development/pdf/education-as-development-es.pdf) |
 | Svenska | [sv.md](texts/education-as-development/sv.md) | [PDF](texts/education-as-development/pdf/education-as-development-sv.pdf) |
+| العربية | [ar.md](texts/education-as-development/ar.md) | [PDF](texts/education-as-development/pdf/education-as-development-ar.pdf) |
 | Français | [fr.md](texts/education-as-development/fr.md) | [PDF](texts/education-as-development/pdf/education-as-development-fr.pdf) |
 | Deutsch | [de.md](texts/education-as-development/de.md) | [PDF](texts/education-as-development/pdf/education-as-development-de.pdf) |
 | Қазақша | [kk.md](texts/education-as-development/kk.md) | [PDF](texts/education-as-development/pdf/education-as-development-kk.pdf) |
@@ -32,6 +33,7 @@ The second reference text: the practice. What an immersion is, the two lenses we
 | Українська | [uk.md](texts/what-we-actually-do/uk.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-uk.pdf) |
 | Español | [es.md](texts/what-we-actually-do/es.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-es.pdf) |
 | Svenska | [sv.md](texts/what-we-actually-do/sv.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-sv.pdf) |
+| العربية | [ar.md](texts/what-we-actually-do/ar.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-ar.pdf) |
 | Français | [fr.md](texts/what-we-actually-do/fr.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-fr.pdf) |
 | Deutsch | [de.md](texts/what-we-actually-do/de.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-de.pdf) |
 | Қазақша | [kk.md](texts/what-we-actually-do/kk.md) | [PDF](texts/what-we-actually-do/pdf/what-we-actually-do-kk.pdf) |
@@ -49,6 +51,7 @@ The third reference text: two old questions of education — what to teach child
 | Українська | [uk.md](texts/first-play-the-future/uk.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-uk.pdf) |
 | Español | [es.md](texts/first-play-the-future/es.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-es.pdf) |
 | Svenska | [sv.md](texts/first-play-the-future/sv.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-sv.pdf) |
+| العربية | [ar.md](texts/first-play-the-future/ar.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-ar.pdf) |
 | Français | [fr.md](texts/first-play-the-future/fr.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-fr.pdf) |
 | Deutsch | [de.md](texts/first-play-the-future/de.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-de.pdf) |
 | Қазақша | [kk.md](texts/first-play-the-future/kk.md) | [PDF](texts/first-play-the-future/pdf/first-play-the-future-kk.pdf) |
@@ -65,6 +68,7 @@ This is a working edition: the text changes. The edition date is on the first li
 - `tools/diff_blocks.py` — lists the blocks that changed between two editions of the Russian text, so translators know what to redo.
 - `tools/check_translation.py` — checks that a translation mirrors the Russian original block for block.
 - `tools/build_pdf.sh` — builds the PDFs of every text (needs pandoc and xelatex).
+- `tools/build_pdf_ar.py` — builds the Arabic PDFs, right to left (needs pandoc, Chrome and the Amiri font).
 
 ## License
 
